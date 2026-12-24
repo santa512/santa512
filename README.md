@@ -1,34 +1,24 @@
-<a href="#">
-  <img 
-    alt="React" 
-    width="100%" 
-    style="padding-right:10px;" 
-    src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:2d00f7,11:6a00f4,22:8900f2,33:a100f2,44:b100e8,55:bc00dd,66:d100d1,77:db00b6,88:e500a4,99:f20089,100:f20089&text=Welcome%20to%20my%20GitHub&reversal=true&section=header&fontAlignY=45&fontSize=40&textBg=false&animation=twinkling&fontColor=FFFFFF" 
-  />
-</a><br>
+<img src="./assets/christmas/header.svg" width="100%" alt="Merry Christmas! Welcome to my GitHub" />
+
 
 <h1 align="center"> 
-  About Me
+  🎄 About Me
   <a href="#--about-me--">
     <img src="https://raw.githubusercontent.com/HighAmbition211/HighAmbition211/auxiliary/others/star.gif" width="35" height="35">
   </a>
 </h1>
 
 <h3 align="center">
-💻 Senior Software Engineer | Solution Architect<br>
-🤖 Building AI-powered, cloud-native full-stack products<br>
-🚀 Always ready to collaborate for Dev Experiments<br>
-🎯 Life Hack: "Explore 🔥 and Explode 💣 with knowledge"<br>
-⚡ Always open to meet new people and explore new opportunities 🫱🏻‍🫲🏻
+🎅 Senior Software Engineer | Solution Architect<br>
+🎁 Building AI-powered, cloud-native full-stack products<br>
+🦌 Always ready to collaborate for Dev Experiments<br>
+🌟 Life Hack: "Explore 🔥 and Explode 💣 with knowledge"<br>
+❄️ Always open to meet new people and explore new opportunities 🫱🏻‍🫲🏻
 </h3>
 
-###
+<p align="center"><img src="./assets/christmas/lights.svg" width="100%" alt="" /></p>
 
-
-###
-
-<br>
-<h1 align="center" style="border-bottom:none;">Skills</h1>
+<h1 align="center" style="border-bottom:none;">🎁 Skills 🎁</h1>
 <br>
 
 <div align="center">
@@ -197,19 +187,19 @@
 
 </div>
 
-###
+<p align="center"><img src="./assets/christmas/lights.svg" width="100%" alt="" /></p>
 
-<h2 align="center">❤️ Let's get connected:</h2>
+<h2 align="center">🔔 Let's get connected:</h2>
 
 <div align="center">
-  <a href="https://discord.com/users/bigbang908"><img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo" /></a>
-  <a href="mailto:softcoder210@gmail.com"><img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo" /></a>
-  <a href="https://t.me/boomleo"><img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=2CA5E0&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="telegram logo" /></a>
+  <a href="https://discord.com/users/bigbang908"><img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=C8102E&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo" /></a>
+  <a href="mailto:softcoder210@gmail.com"><img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=146B3A&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo" /></a>
+  <a href="https://t.me/boomleo"><img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=C8102E&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="telegram logo" /></a>
 </div>
 
-###
+<p align="center"><img src="./assets/christmas/lights.svg" width="100%" alt="" /></p>
 
-<h2 align="center">Profile Views</h2>
+<h2 align="center">⛄ Profile Views</h2>
 
 <p align="center">
   <strong>Counting of visitors to this page in this section started from April 19, 2026 </strong> 👀
@@ -221,19 +211,14 @@
 
 <br clear="both">
 
+<p align="center"><img src="./assets/christmas/lights.svg" width="100%" alt="" /></p>
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Santa512/Santa512/output/snake.svg" alt="Snake animation" />
+  <a href="https://gitshine.com/stats/santa512"><img src="https://gitshine.com/card/santa512?layout=snake" alt="santa512's contribution snake" /></a>
 </p>
 
-###
+<p align="center">
+  <a href="https://gitshine.com/stats/santa512"><img src="https://gitshine.com/card/santa512" alt="santa512's GitHub stats" /></a>
+</p>
 
-<a href="#">
-  <img 
-    alt="Finish" 
-    width="100%" 
-    style="padding-right:10px;" 
-    src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:2d00f7,11:6a00f4,22:8900f2,33:a100f2,44:b100e8,55:bc00dd,66:d100d1,77:db00b6,88:e500a4,99:f20089,100:f20089&section=footer" 
-  />
-</a>
-
-[![santa512's GitHub stats](https://gitshine.com/card/santa512)](https://gitshine.com/stats/santa512)
+<img src="./assets/christmas/footer.svg" width="100%" alt="Happy Holidays and a Happy New Year" />
