@@ -235,3 +235,5 @@
     src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:2d00f7,11:6a00f4,22:8900f2,33:a100f2,44:b100e8,55:bc00dd,66:d100d1,77:db00b6,88:e500a4,99:f20089,100:f20089&section=footer" 
   />
 </a>
+
+[![santa512's GitHub stats](https://gitshine.com/card/santa512)](https://gitshine.com/stats/santa512)
