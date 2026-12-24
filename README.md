@@ -16,6 +16,8 @@
 ❄️ Always open to meet new people and explore new opportunities 🫱🏻‍🫲🏻
 </h3>
 
+<p align="center"><img src="./assets/cat-deploy.svg" width="100%" alt="A cat knocks coffee onto a terminal mid-deploy, production catches fire, and the cat says: works on my machine" /></p>
+
 <p align="center"><img src="./assets/christmas/lights.svg" width="100%" alt="" /></p>
 
 <h1 align="center" style="border-bottom:none;">🎁 Skills 🎁</h1>
